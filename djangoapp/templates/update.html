@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update</title>
+     {% load static %}
+    <link rel="stylesheet" href="{% static 'style/style.css' %}">
+</head>
+<!-- <body style="background-color: rgb(4, 35, 40);">
+     
+    <div class="home">
+    <h1>Student Details</h1>
+    <form method="post" action="/update/{{datas.id}}">
+         {% csrf_token %}
+        Student Name:
+        <input type="text" name="name" value="{{datas.name}}" required>
+        <br>
+        Total Mark:
+        <input type="text"  name="total" value="{{datas.total}}" required>
+        <button name="submit" value="update">Update</button>
+        
+    </form>
+    </div> -->
+
+    <body style="background-color: rgb(4, 35, 40);">
+     
+
+    <div class="home">
+
+   <h1>register Update</h1>
+   <form method="post">
+         {% csrf_token %}
+        
+         <br>
+         <br>
+       <label> User Name</label>
+        <input type="text" style="border-radius: 2rem; width: 12rem; height: 2rem; text-align: center;  margin-left: 40px; " placeholder="Enter your Name" name="name" value="{{datas.name}}" required>
+       <br>
+       <br>
+        <label> Email ID</label>
+        <input type="email" placeholder="Enter your Email ID" name="email" style="border-radius: 2rem; width: 12rem; height: 2rem; margin-left:53px;text-align: center; " value="{{datas.email}}" required>
+        <br>
+        <br>
+        <label> Age</label>
+        <input type="age" placeholder="Enter your age" name="age" style="border-radius: 2rem; width: 12rem; height: 2rem; margin-left: 85px;text-align: center; " value="{{datas.age}}" required>
+        <br>
+        <br>
+        <label> Address</label>
+        <input type="text" placeholder="Enter your Address" name="address" style="border-radius: 2rem; width: 12rem; height: 2rem; margin-left: 56px;text-align: center; " value="{{datas.address}}" required>
+        <br>
+        <br>
+        
+        <label> Contact</label>
+        <input type="text" placeholder="Enter your Contact" name="contact" style="border-radius: 2rem; width: 12rem; height: 2rem; margin-left: 57px;text-align: center; " value="{{datas.contact}}" required>
+        <br>
+        <br>
+        <button name="sumbit" value="update" style="border-radius: 2rem; height: 3rem; width: 10rem; margin-top: 2rem; margin-left: 5rem;">update</button>
+        
+    </form>
+    
+</div>
+    
+</body>
+</html>
